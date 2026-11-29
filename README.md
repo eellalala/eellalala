@@ -1,16 +1,21 @@
-## Hi there 👋
 
-<!--
-**eellalala/eellalala** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+# ˚₊‧꒰ა ໑  ໒꒱ ‧₊˚
 
-Here are some ideas to get you started:
+<pre>
+         ╭──────────╮  
+ᓚ₍^..^₎ <  hello!   │ 
+         ╰──────────╯ 
+</pre>
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+<img src="self.png" align="right" width="200" height="180"/>
+
+### ⊹ ࣪ ˖ ella
+
+- business and computer science @ ubc
+- dev, design, and art sometimes
+- i also like reviewing food
+
+![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=for-the-badge&logo=typescript&logoColor=white)
+![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)
+![Java](https://img.shields.io/badge/Java-ED8B00?style=for-the-badge&logo=openjdk&logoColor=white)
+![C++](https://img.shields.io/badge/C++-00599C?style=for-the-badge&logo=cplusplus&logoColor=white)
