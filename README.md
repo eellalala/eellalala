@@ -7,7 +7,7 @@
          ╰──────────╯ 
 </pre>
 
-<img src="self.png" align="right" width="200" height="180"/>
+<img src="self.png" align="right" width="200" height="220"/>
 
 ### ⊹ ࣪ ˖ ella
 
